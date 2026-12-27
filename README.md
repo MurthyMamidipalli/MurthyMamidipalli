@@ -12,9 +12,9 @@
 - 📋 Knowledge of IT asset management and end-user support.
 - 🚀 Passionate about learning new technologies and improving IT operations.
 
-💼 Professional Experience
+💼 _**Professional Experience**_
 
-🟢 Junior Desktop Engineer
+🟢 **Junior Desktop Engineer**
 Alivira Animal Health Limited | **Present**
 
 - Providing end-to-end IT support.
@@ -27,7 +27,7 @@ Alivira Animal Health Limited | **Present**
 - Supporting IT asset management.
 - Ensuring minimal downtime for business users.
 
-🔵 IT Hardware & Technical Support
+🔵 **IT Hardware & Technical Support**
 **Bhavya Cements | Previous Experience**
 
 - PC assembly and hardware installation.
@@ -38,7 +38,7 @@ Alivira Animal Health Limited | **Present**
 - Desktop system maintenance.
 - Diagnosing and resolving technical issues.
 
-🛠️ Technical Skills
+🛠️ _**Technical Skills**_
 
 - 💻 Desktop & Laptop Support
 - 🖥️ Windows OS Installation & Configuration
@@ -50,19 +50,16 @@ Alivira Animal Health Limited | **Present**
 - 📋 IT Asset Management
 - 🛠️ System Maintenance
 - 🔍 Technical Issue Diagnosis
+- 🌐 Networking
 
-🎯 Professional Objective
+🎯 _**Professional Objective**_
 
-Dedicated IT professional with hands-on experience
-in desktop engineering, hardware troubleshooting,
-system administration support, and IT infrastructure
-operations.
+Dedicated IT professional with hands-on experience in desktop engineering, hardware troubleshooting, system administration support, and IT infrastructure operations.
 
-Focused on delivering reliable technical support,
-minimizing downtime, and continuously developing
+Focused on delivering reliable technical support, minimizing downtime, and continuously developing
 technical expertise.
 
-📫 Connect With Me
+📫 **Connect With Me**
 
 GitHub: https://github.com/MurthyMamidipalli
 Linked In : https://www.linkedin.com/in/ramachandra-murthy-mamidipalli-85a67a208/ ,
