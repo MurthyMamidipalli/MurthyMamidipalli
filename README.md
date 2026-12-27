@@ -15,7 +15,7 @@
 💼 Professional Experience
 
 🟢 Junior Desktop Engineer
-Alivira Animal Health Limited | Present**
+Alivira Animal Health Limited | **Present**
 
 - Providing end-to-end IT support.
 - Managing desktop and infrastructure operations.
