@@ -65,7 +65,7 @@ technical expertise.
 📫 Connect With Me
 
 GitHub: https://github.com/MurthyMamidipalli
-Linked IN : https://www.linkedin.com/in/ramachandra-murthy-mamidipalli-85a67a208/
-Portfolio : https://ramachandra-murthy-mamidipalli-port.vercel.app/
-WhatsApp : https://wa.me/9390692684
-Instagram : https://www.instagram.com/murthy_mamidipalli
+Linked In : https://www.linkedin.com/in/ramachandra-murthy-mamidipalli-85a67a208/ ,
+Portfolio : https://ramachandra-murthy-mamidipalli-port.vercel.app/,
+WhatsApp : https://wa.me/9390692684 ,
+Instagram : https://www.instagram.com/murthy_mamidipalli ,
